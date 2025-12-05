@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Burger City</title>
+</head>
+
+<body class="box-border flex flex-col bg-[#f8f9fa] h-full">
+    
+    <header class="p-5 shadow-2xl h-auto flex flex-row items-center justify-between bg-white">
+        <a href="#" class="font-bold text-lg">🍔BurgerCity</a>
+        <nav>
+            <ul class="flex flex-row gap-5 justify-center text-[#6c757d]">
+                <li><a href="#" class="hover:text-[#ff6b35]">Home</a></li>
+                <li><a href="#menu" class="hover:text-[#ff6b35]">Menu</a></li>
+                <li><a href="#about" class="hover:text-[#ff6b35]">About</a></li>
+                <li><a href="#contact" class="hover:text-[#ff6b35]">Contact</a></li>
+            </ul>
+        </nav>
+            <button class="bg-[#ff6b35] rounded-md text-white p-3">Order now</button>
+    </header>
+
+    <section id="home" class=" block m-auto w-[80%]">
+        <article class=" flex flex-row  h-auto w-full">
+
+            <div class="w-[50%] p-5 gap-3 flex flex-col">
+                <h1 class="font-bold">The Best Burger of the City</h1>
+
+                <p class=" wrap-break-word">Fresh ingredients, unparalleled flavor with meat made in-house. 
+                    <br>Order your burger now!</br></p>
+                <nav>
+                    <a href="#menu"><button class="bg-[#ff6b35] rounded-md text-white p-3 font-bold">See menu</button></a>
+                    <a href="https://wa.me/5524222003838?text=Hey%2C%20vi%20que%20voc%C3%AA%20nos%20chamou.%20Seja%20bem-vindo(a)!%20Nosso%20atendimento%20funciona%20das%2008h%20%C3%A0s%2022h.%20Estamos%20prontos%20para%20te%20atender!%20%F0%9F%98%8A">
+                        
+                        <button class="border border-[#ff6b35] font-bold rounded-md text-[#ff6b35] p-3"> 📱 WhatsApp</button>
+                    </a>
+                </nav>
+
+                <ul class="text-sm/6 flex flex-row gap-3">
+                    <li class="flex flex-col"><strong>+1000</strong> Pleased costumers</li>
+                    <li class="flex flex-col"><strong>4.5 </strong> Rates⭐ </li>
+                    <li class="flex flex-col"><strong>50min</strong> Delivery on average</li>
+                </ul>
+            </div>
+            <div class="w-[50%] m-auto"><img class="object-cover h-[350px]"  src="https://images.pexels.com/photos/1639557/pexels-photo-1639557.jpeg" alt="Burger cover"></div>
+        </article>
+        
+    </section>
+
+    <section id="menu" class="p-10">
+        <h2 class="text-center font-semibold text-2xl">Menu</h2>
+        <p class="text-center text-lg text-[#6c757d] mb-5">Choose your favorite and order via WhatsApp</p>
+
+        <article id="menu-list" class="flex w-full gap-3 ">
+
+            <!-- burger -->
+            <div class=" rounded-md">
+            <img src="https://images.pexels.com/photos/3742373/pexels-photo-3742373.jpeg" alt="Bacon" class="w-full h-48 object-cover">
+            <h2 class="text-2xl font-bold text-dark mt-4 px-4">The Classic American</h2>
+            <p class="text-gray px-4 mt-1 mb-3 h-56">The foundation of all great burgers: a juicy beef patty seasoned simply, topped with melted American cheese, crisp lettuce, a thick slice of tomato, onion, and pickles, all nestled inside a toasted sesame seed bun. It's simple, reliable, and perfectly balanced.</p>
+            <div class="flex justify-between items-center p-4 border-t border-gray-200">
+                <p class="text-sms font-semibold text-primary">R$ 15,00</p> 
+                <button class="bg-[#ff6b35] rounded-md text-white p-3">
+                    Order
+                </button>
+            </div>
+            </div>
+            <!-- burger -->
+            <div class=" rounded-md">
+            <img src="https://images.pexels.com/photos/1639557/pexels-photo-1639557.jpeg" alt="Bacon" class="w-full h-48 object-cover">
+            <h2 class="text-2xl font-bold text-dark mt-4 px-4">The Smokey BBQ Tower</h2>
+            <p class="text-gray px-4 mt-1 h-56 mb-3">A towering creation featuring a generous beef patty, drenched in a rich, tangy hickory smoke BBQ sauce. It's layered with thick-cut crispy bacon, a handful of golden fried onions, and a layer of creamy provolone cheese, offering a sweet and savory, textural experience.</p>
+            <div class="flex justify-between items-center p-4 border-t border-gray-200">
+                <p class="text-sms font-semibold text-primary">R$ 25,00</p> 
+                <button class="bg-[#ff6b35] rounded-md text-white p-3">
+                    Order
+                </button>
+            </div>
+            </div>
+            <!-- burger -->
+            <div class=" rounded-md">
+            <img src="https://images.pexels.com/photos/12573397/pexels-photo-12573397.jpeg" alt="Bacon" class="w-full h-48 object-cover">
+            <h2 class="text-2xl font-bold text-dark mt-4 px-4">The Spicy Jalapeño Fiesta</h2>
+            <p class="text-gray px-4 mt-1 mb-3 h-56">Ignite your taste buds with this fiery burger! It starts with a perfectly grilled patty, generously loaded with thinly sliced fresh jalapeños and a spicy pepper jack cheese. Finished with a drizzle of Sriracha mayo and crunchy tortilla strips for an extra kick and crunch.</p>
+            <div class="flex justify-between items-center p-4 border-t border-gray-200">
+                <p class="text-sms font-semibold text-primary">R$ 55,00</p> 
+                <button class="bg-[#ff6b35] rounded-md text-white p-3">
+                    Order
+                </button>
+            </div>
+            </div>
+            <!-- burger -->
+            <div class="rounded-md">
+            <img src="https://images.pexels.com/photos/11462882/pexels-photo-11462882.jpeg" alt="Bacon" class="w-full h-48 object-cover">
+            <h2 class="text-2xl font-bold text-dark mt-4 px-4">The Gourmet Mushroom Swiss</h2>
+            <p class="text-gray px-4 mt-1 mb-3 h-56">An elegant choice that skips the heavy sauces. This burger features a premium patty topped with a sautéed medley of exotic mushrooms (like shiitake and oyster) and smothered in rich, melted Swiss cheese. It's often served on a toasted brioche bun with a hint of roasted garlic aioli.</p>
+            <div class="flex justify-between items-center p-4 border-t border-gray-200">
+                <p class="text-sms font-semibold text-primary">R$ 20,00</p> 
+                <button class="bg-[#ff6b35] rounded-md text-white p-3">
+                    Order
+                </button>
+            </div>
+            </div>
+        
+        </article>
+
+    </section>
+
+    <section id="about" class="flex items-center justify-center gap-10 w-full" >
+
+        <img src="https://images.pexels.com/photos/2702674/pexels-photo-2702674.jpeg" class="w-95 rounded-md" alt="Image our story">
+
+        <article class=" text-sm/7 p-5">
+            <h2 class="text-2xl font-semibold">Our history</h2>
+            <p>Since 2010, we have been serving our customers with the best burgers in the city.</p>
+            <p>We are the best in the city.</p>
+
+            <nav>
+                <ul class="text-sm/relaxed">
+                    <strong>
+                        <li>🥩 Fresh meat made in-house</li>
+                    </strong>
+                    <strong>
+                        <li>🚀 Easy delivery</li>
+                    </strong>
+                    <strong>
+                        <li>💳 Easy payment</li>
+                    </strong>
+                </ul>
+            </nav>
+        </article>
+
+    </section>
+
+    <section id="cta" class=" mt-10 p-3 bg-[#ff6b35] text-white flex flex-col gap-3 items-center">
+        <h1>Are you starving?</h1>
+        <p>Order your burger now and receive it in your house</p>
+        <a href="https://wa.me/5524222003838?text=Hey%2C%20vi%20que%20voc%C3%AA%20nos%20chamou.%20Seja%20bem-vindo(a)!%20Nosso%20atendimento%20funciona%20das%2008h%20%C3%A0s%2022h.%20Estamos%20prontos%20para%20te%20atender!%20%F0%9F%98%8A"
+        >  <button class="bg-white font-semibold p-3 rounded-md text-[#ff6b35]">📱 Order via WhatsApp</button></a>
+    </section>
+
+   <footer id="contact" class="flex p-5 bg-black text-white justify-between flex-row">
+       <section class="flex flex-col gap-3">
+        <p class="font-bold">🍔 Burger City</p>
+        <p>The best burger all over the city</p>
+    </section>
+      <section class="flex flex-col gap-3">
+        <p class="font-bold">Time</p>
+        <p>Tuesday to Sunday</p>
+        <p>08h to 22h</p>
+    </section>
+      <section class="flex flex-col gap-3">
+        <p class="font-bold">Contact</p>
+        <p>(244) 222-00-38-38</p>
+        <p class="text-dark">📍 Maianga, Matadores stress</p>
+    </section>
+
+      <section class="flex flex-col gap-3">
+        <p class="font-bold">Follow us</p>
+        <a href="">Instagram</a>
+        <p>Facebook</p>
+    </section>
+   </footer>
+
+    <div id="btn-top" 
+     class="bg-[#ff6b35] text-white fixed bottom-5 right-25 rounded-full p-4 shadow-lg cursor-pointer">
+    <a href="#" class="block font-bold">Top ↑</a>
+    </div>
+
+</body>
+
+    <script>
+      window.addEventListener('scroll', function() {
+    const posicaoVertical = window.scrollY;
+    const botaoTopo = document.getElementById('btn-top');
+
+    // Se o botão existir no DOM, aplique a cor de fundo
+    if (botaoTopo) {
+
+        if (posicaoVertical > 1800) {
+            botaoTopo.style.display = 'block';
+        } else {
+            botaoTopo.style.display = 'none';
+        }
+    }
+});
+   </script>
+</html>
